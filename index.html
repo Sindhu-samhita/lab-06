@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Resource Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Resource Management System</h1>
+        <p>Manage and access useful learning resources</p>
+    </header>
+
+    <div class="container">
+
+        <div class="form-container">
+            <h2>Add New Resource</h2>
+
+            <input type="text" id="resourceName"
+                placeholder="Resource Name">
+
+            <select id="resourceCategory">
+                <option value="">Select Category</option>
+                <option value="Notes">Notes</option>
+                <option value="Books">Books</option>
+                <option value="Videos">Videos</option>
+                <option value="Websites">Websites</option>
+            </select>
+
+            <textarea id="resourceDescription"
+                placeholder="Resource Description"></textarea>
+
+            <input type="url" id="resourceLink"
+                placeholder="Resource Link">
+
+            <button onclick="addResource()">Add Resource</button>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="searchInput"
+                placeholder="Search resources..."
+                onkeyup="searchResources()">
+
+            <select id="filterCategory"
+                onchange="filterResources()">
+                <option value="All">All Categories</option>
+                <option value="Notes">Notes</option>
+                <option value="Books">Books</option>
+                <option value="Videos">Videos</option>
+                <option value="Websites">Websites</option>
+            </select>
+        </div>
+
+        <div id="resourceList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
